@@ -84,6 +84,7 @@ La seule raison de préférer la version originale, c'est si vous avez déjà un
 
 === Matériel ===
 ====Pour toutes les versions====
+image::Open-GraiNMaster/wiki/Arduino_mega.jpg[Arduino MEGA]
 [[File:Arduino mega.jpg|right|400px|RTENOTITLE]]
 * un arduino Mega 2560 R3. Soutenir les créateurs officiels est toujours sympa, mais si vous êtes fauchés, on peut en trouver à moins de 10€ chez Aliexpress ou ebay.
 * un LCD shield: prix environ 2€ chez ces mêmes vendeurs
