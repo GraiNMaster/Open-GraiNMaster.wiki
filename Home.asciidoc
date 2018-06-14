@@ -1,12 +1,12 @@
 == Introduction ==
 Salut à tous.
-Certains ont suivi le sujet GraiNmaster sur le forum, la fabrication d'un système semi-automatisé de brassage.(voir ici [https://www.brassageamateur.com/forum/ftopic25406.html [1]])
+Certains ont suivi le sujet GraiNmaster sur le forum, la fabrication d'un système semi-automatisé de brassage.(voir ici https://www.brassageamateur.com/forum/ftopic25406.html)
 
 Ce projet étant maintenant suffisamment abouti, j'ai choisi de partager avec vous un guide pour recréer la partie électronique de ce système !
 
 == Qu'est ce que c'est ? ==
-image::Open-GraiNMaster/wiki/Apercu_appareil.JPG[ap]
-[https://github.com/GraiNMaster/Open-GraiNMaster/blob/master/wiki/Apercu_appareil.JPG] Un petit montage électronique, assemblé à partir de modules tout faits, et qui s'occupe des températures et des temps de paliers lors d'un brassage.
+[https://github.com/GraiNMaster/Open-GraiNMaster/blob/master/wiki/Apercu_appareil.JPG]
+Un petit montage électronique, assemblé à partir de modules tout faits, et qui s'occupe des températures et des temps de paliers lors d'un brassage.
 
 == Que faut-t-il pour pouvoir s'en servir ? ==
 Une cuve munie d'un chauffage électrique. C'est pour ainsi dire la seule contrainte. Après celui qui est capable de piloter le gaz électriquement pourrait sans doute détourner un peu l'appareil pour s'en servir.
@@ -18,9 +18,9 @@ Il faut maintenir des paliers, pendant un temps donné, et à une température a
 == Mais il existe déjà des choses similaires sur le marché ? ==
 Oui et non : le marché évolue, il évolue vite, et entre le début de mon projet et le moment où vous lisez ces lignes, ça peut avoir changé.
 
-Mais quand j'ai commencé les solutions existantes étaient un peu extrèmes :
+Mais quand j'ai commencé les solutions existantes étaient un peu extrêmes :
 * Soit le basique type PID chinois STC1000 + une minuterie de cuisine (ça marche, je dis pas le contraire) ;
-* Soit du très compliqué équipé de série avec interface graphique sur écran 32" 6 millions de couleurs, smartphone, PC, wifi, multimédia, peinture métallisée, lecteur MP3 bluetooth XD ... ;
+* Soit du très compliqué équipé de série avec interface graphique sur écran 32" 6 millions de couleurs, smartphone, PC, wifi, multimédia, peinture métallisée, lecteur MP3 Bluetooth XD ... ;
 * Soit on est un peu bricoleur et on peut bricoler le STC1000 pour le flasher avec un autre programme. 
 
 Ces solutions ne me plaisaient pas, c'était soit trop cher, soit trop basique.
@@ -46,7 +46,7 @@ Avant d'aborder la réalisation, merci de vérifier :
 # que c'est bien de ça que vous avez besoin, ça peut sembler évident, mais peut être que les solutions basiques vous suffisent, ou peut être que vous recherchez plus complexe sans que le prix ne soit un problème ;
 # que vous êtes dotés de bon sens (on utilise pas du matériel amateur pour faire autre chose que de la bière amateur, c'est pas interdit de s'en servir pour aller plus loin, mais c'est pas fait pour ça donc vous n'irez pas pleurer si ça ne marche pas. Pas de SAV ni de garanties !) ;
 # que vous comprenez au moins les bases de l'électronique (le fil rouge sur le bouton rouge ...XD) ;
-# que vous <u>'''MAITRISEZ PARFAITEMENT'''</u> les règles de sécurité électrique et que vous n'allez pas les contourner pour économiser 3 radis. J'inciste '''TRES''' lourdement sur ce point car il en va de votre vie. L'électricité '''TUE''', et mal maîtrisée, elle peut aussi causer d'autre accidents domestiques (incendie par exemple) ;
+# que vous <u>'''MAITRISEZ PARFAITEMENT'''</u> les règles de sécurité électrique et que vous n'allez pas les contourner pour économiser 3 radis. J’insiste '''TRÈS''' lourdement sur ce point car il en va de votre vie. L'électricité '''TUE''', et mal maîtrisée, elle peut aussi causer d'autre accidents domestiques (incendie par exemple) ;
 # que vous savez vous servir d'un ordinateur, d'un tournevis et d'un fer à souder, et peut être aussi d'un multimètre basique ;
 # que vous comprenez le français car pour l'instant je ne me suis pas donné la peine de traduire quoique ce soit.
 
@@ -79,7 +79,7 @@ Environ 100€ ?
 
 === Quelle version choisir ? ===
 La version standard est recommandée pour tous.
-La version dite éco a pour seule différence qu'elle se passe d'élément de commande proportionelle, pour privilégier un système tout ou rien parfois plus économique à l'achat et plus polyvalent.
+La version dite éco a pour seule différence qu'elle se passe d'élément de commande proportionnelle, pour privilégier un système tout ou rien parfois plus économique à l'achat et plus polyvalent.
 La seule raison de préférer la version originale, c'est si vous avez déjà un équipement utilisant des sondes PT100 ou PT1000, ou si vous avez un autre circuit de mesure de température capable d'envoyer une information proportionnelle en tension 0-5V.
 
 === Matériel ===
@@ -102,7 +102,7 @@ image::Open-GraiNMaster/wiki/Arduino_mega.jpg[Arduino MEGA]
 - une alimentation pour votre montage (9V si on se sert du régulateur de l'arduino - 5V si on se branche en direct) 2 à 10€
 
 + au choix : 
-- Un relais 5V assez puissant pour contrôler votre élément de chauffe (ne pas hésiter à fortement sur-dimentionner) en tapant 'relay arduino' on trouve pas mal de choses.
+- Un relais 5V assez puissant pour contrôler votre élément de chauffe (ne pas hésiter à fortement sur-dimensionner) en tapant 'relay arduino' on trouve pas mal de choses.
 
 Choisir impérativement une version optocouplée. Comptez 3-4€ pour un module comprenant deux relais. À réserver aux petites puissances, les relais 5V sont rarement prévus pour les grosses charges.
 Pour info, on trouve une plaque signalétique sous les appareils avec indiqué les puissances, à partir de cette info, on peut estimer l'ampérage (l'intensité) nécessaire en Ampères.
@@ -125,7 +125,7 @@ Pour plus d'infos sur intensité, tension, puissance, voir par exemple ici :[htt
 
 - Solution plus sûre (mais nécessite un peu d'électronique) faire soi-même l'optocoupleur, et piloter un relais acheté chez un revendeur sérieux (Farnell, radiospares, TME, mouser...) environ 10€ pour un relais 10A , 2€ pour un optocoupleur. Il faudra peut être prévoir d'alimenter le relais en 12V ce qui ajoute donc une alim dans les frais ...
 - solution un peu usine à gaz : commander un petit relais 5V avec l'arduino, et ce relais pilote l'alimentation d'un gros relais ou d'un contacteur. Attention les contacteurs ça fait des gros CLAC! quand ça contacte, et ça peut surprendre. C'est pas économique du tout mais on peut envisager de très grosses puissances
-- solution plus coûteuse : un relais "solid state" SSR attention toutefois à pouvoir le piloter en 5V. NE PAS PRENDRE UNE MERDE DE CONTREFACON !! il vaut mieux prendre un SSR 15A de marque shneider electric, Merlin gerin, siemens qu'un 40A de marque king kong tong qui prendra feu dès qu'on lui tire 5A dessus !
+- solution plus coûteuse : un relais "solid state" SSR attention toutefois à pouvoir le piloter en 5V. NE PAS PRENDRE UNE MERDE DE CONTREFAÇON !! il vaut mieux prendre un SSR 15A de marque shneider electric, Merlin gerin, siemens qu'un 40A de marque king kong tong qui prendra feu dès qu'on lui tire 5A dessus !
 Compter environ 30€ pour du matériel sérieux chez un distributeur sérieux. moins cher c'est forcément suspect. Économiquement cette solution présente finalement peu d'intérêt face à la version standard. Le seul intérêt c'est si vous avez déjà le SSR qui attend sagement sur l'étagère...
 
 ====Pour la version standard====
