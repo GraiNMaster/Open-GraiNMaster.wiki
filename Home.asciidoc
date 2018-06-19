@@ -1,6 +1,7 @@
 == Introduction ==
 Salut à tous.
-Certains ont suivi le sujet GraiNmaster sur le forum, la fabrication d'un système semi-automatisé de brassage.(voir ici https://www.brassageamateur.com/forum/ftopic25406.html)
+Certains ont suivi le sujet GraiNmaster sur le forum, la fabrication d'un système semi-automatisé de brassage.
+(voir ici https://www.brassageamateur.com/forum/ftopic25406.html)
 
 Ce projet étant maintenant suffisamment abouti, j'ai choisi de partager avec vous un guide pour recréer la partie électronique de ce système !
 
