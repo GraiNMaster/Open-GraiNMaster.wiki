@@ -6,8 +6,8 @@ Certains ont suivi le sujet GraiNmaster sur le forum, la fabrication d'un systè
 Ce projet étant maintenant suffisamment abouti, j'ai choisi de partager avec vous un guide pour recréer la partie électronique de ce système !
 
 == Qu'est ce que c'est ? ==
-image::https://github.com/GraiNMaster/Open-GraiNMaster/blob/master/wiki/Apercu_appareil.JPG[Aperçu appareil]
 Un petit montage électronique, assemblé à partir de modules tout faits, et qui s'occupe des températures et des temps de paliers lors d'un brassage.
+image::https://github.com/GraiNMaster/Open-GraiNMaster/blob/master/wiki/Apercu_appareil.JPG[Aperçu appareil]
 
 == Que faut-t-il pour pouvoir s'en servir ? ==
 Une cuve munie d'un chauffage électrique. C'est pour ainsi dire la seule contrainte. Après celui qui est capable de piloter le gaz électriquement pourrait sans doute détourner un peu l'appareil pour s'en servir.
